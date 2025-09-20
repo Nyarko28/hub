@@ -1,0 +1,31 @@
+{
+  "name": "business-startup-hub",
+  "version": "1.0.0",
+  "description": "Platform for Entrepreneurs & Financial Aid",
+  "main": "server/index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm run dev",
+    "build": "cd client && npm run build",
+    "start": "cd server && npm start",
+    "install-all": "npm install && cd server && npm install && cd ../client && npm install"
+  },
+  "keywords": [
+    "business",
+    "startup",
+    "entrepreneurs",
+    "funding",
+    "platform"
+  ],
+  "author": "Business Startup Hub Team",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "dependencies": {
+    "i18next": "^25.5.2",
+    "react-i18next": "^15.7.3",
+    "react-joyride": "^2.9.3"
+  }
+}
